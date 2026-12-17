@@ -1810,3 +1810,9 @@ body.has-certificate-bar .call-button {
     opacity: 0.7;
     margin-bottom: 0;
 }
+
+/* Короткий опис ритуалу над складом */
+.ritual p.ritual__lead {
+    font-style: italic;
+    opacity: 1;
+}
