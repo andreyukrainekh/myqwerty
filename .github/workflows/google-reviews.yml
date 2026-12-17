@@ -2,8 +2,10 @@
 name: Google reviews
 
 on:
-  schedule:
-    - cron: '0 4 * * *'
+  # Щоденний запуск вимкнено: немає активної оплати Google Cloud, відгуки ведуться вручну в data/reviews.json.
+  # Щоб увімкнути знову, поверніть:
+  # schedule:
+  #   - cron: '0 4 * * *'
   workflow_dispatch:
 
 permissions:

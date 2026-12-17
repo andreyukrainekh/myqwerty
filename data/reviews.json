@@ -1,3 +1,71 @@
 {
-  "reviews": []
+  "updatedAt": "2026-12-17T21:30:00.000Z",
+  "source": "manual",
+  "name": "Студія Масажу «ТАМРІ»",
+  "rating": 4.9,
+  "userRatingCount": 73,
+  "googleMapsUri": "https://www.google.com/maps?cid=7012477815199181934",
+  "reviewsUri": "https://www.google.com/maps?cid=7012477815199181934",
+  "reviews": [
+    {
+      "rating": 5,
+      "originalText": { "text": "Дуже сподобався масаж!\nХодили на парний класичний масаж, залишилися максимально задоволені. Чудова атмосфера, приємні враження та справжнє розслаблення. Обов’язково повернемося ще раз! Рекомендуємо! 🥰" },
+      "publishTime": "2026-11-26T12:00:00Z",
+      "authorAttribution": {
+        "displayName": "Анна Свистун",
+        "uri": "https://www.google.com/maps/contrib/103849875877243097785/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocJI7iiHYSLtau4G5e9jzWVHq9wlWybX15OCaEPPRV8kZxLeyQ=w88-h88-p-rp-mo-br100"
+      }
+    },
+    {
+      "rating": 5,
+      "originalText": { "text": "Відвідували студію разом із чоловіком, були на парному масажі. Дуже сподобалося! 🥰 Неймовірно приємна та затишна атмосфера, де можна повністю розслабитися й відпочити. Усе на найвищому рівні: професійний підхід, уважне ставлення та ввічливість. Залишилися дуже задоволені, отримали справжнє задоволення від процедури! Обов’язково рекомендуємо та з радістю завітаємо ще раз! ❤️" },
+      "publishTime": "2026-11-15T12:00:00Z",
+      "authorAttribution": {
+        "displayName": "Катерина Токарєва",
+        "uri": "https://www.google.com/maps/contrib/101766014243469956299/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocJOClaotK6CDG5aAvHsalDyshLeTO00P70T0vvpTlGlkGhQiw=w88-h88-p-rp-mo-ba12-br100"
+      }
+    },
+    {
+      "rating": 5,
+      "originalText": { "text": "Відвідала цю студію за сертифікатом, чудові враження, прекрасні спеціалісти (була майже у всіх). Масаж спробувала як ручний так і апаратний, все сподобалось. Дякую за гарну атмосферу." },
+      "publishTime": "2026-11-10T12:00:00Z",
+      "authorAttribution": {
+        "displayName": "Альона Фоміна",
+        "uri": "https://www.google.com/maps/contrib/112682845892827406158/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocLzb1UGIUPdDcqHrmWgibpxJPxCTFXd8RiassbIEQE1SC2Ixw=w88-h88-p-rp-mo-br100"
+      }
+    },
+    {
+      "rating": 5,
+      "originalText": { "text": "Супер розслабляючись массаж все на вищому рівні. Завжди привітний персонал що на рецепції що майстри а Тамара власниця то взагалі булочка. Великий спектр послуг можна і на подарунок обрати і для себе. Рекомендую !" },
+      "publishTime": "2026-10-15T12:00:00Z",
+      "authorAttribution": {
+        "displayName": "Алёна Кухта",
+        "uri": "https://www.google.com/maps/contrib/102171897928452162006/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjXyjrBPbaGx1DaXD4zvlRoV-RGwbMUzyOmDPEoG9OhBa_MCLyE=w88-h88-p-rp-mo-br100"
+      }
+    },
+    {
+      "rating": 5,
+      "originalText": { "text": "У салоні « Тамрі» двічі насолоджувались з чоловіком парним масажем . Майстри молодці. Перший раз було навіть синхронно і в цьому теж своя особливість парного масажу . Музика , атмосфера допомагають ще більше розслабитись.\nЗа другим разом я була в захваті від майстрині Альбіни. Вона чітко знала де треба більше натиснути , де розслабити мʼяз, пальчики і сильні і тендітні водночасі . Я була в нірвані !))) Відпочила і відновилась ." },
+      "publishTime": "2026-10-10T12:00:00Z",
+      "authorAttribution": {
+        "displayName": "Ксения Марченко",
+        "uri": "https://www.google.com/maps/contrib/115725159359198075503/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVLcfleemCs_oXQclvCCx9xBKJCc2e_qJ3dOJwhMCywxeZUWGSbOA=w88-h88-p-rp-mo-ba12-br100"
+      }
+    },
+    {
+      "rating": 5,
+      "originalText": { "text": "У березні мені подарували сертифікат у цей масажний салон, чому я дуже зраділа, оскільки років 6 тому вже була знайома із власницею Тамарою (проходила курс вакумно-роликового масажу). Цього разу обрала масаж спини, оскільки займаюсь спортом і бувають болі у мʼязах. Дякую Анастасії за чудову роботу і приємне спілкування, біль у прямому сенсі «рукою зняло». Приємна атмосфера, гарна локація, завжди підібраний зручний для тебе час, широкий спектр послуг!! Однозначно повернуся ще😍" },
+      "publishTime": "2026-08-15T12:00:00Z",
+      "authorAttribution": {
+        "displayName": "Оксана Павленкова",
+        "uri": "https://www.google.com/maps/contrib/112342645043828832456/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocLcGMP4nnSU0vnmpOPn1h5G1szSFd3z7YeG2gzqaKiM5dZOUA=w88-h88-p-rp-mo-br100"
+      }
+    }
+  ]
 }

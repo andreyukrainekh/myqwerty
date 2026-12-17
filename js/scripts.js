@@ -146,8 +146,8 @@ async function loadGoogleReviews() {
 
     const lang = list.dataset.lang === 'ru' ? 'ru' : 'uk';
     const t = {
-        uk: { reviews: 'відгуків', more: 'Читати на Google Картах', empty: 'Відгуки наших клієнтів — на Google Картах.' },
-        ru: { reviews: 'отзывов', more: 'Читать на Google Картах', empty: 'Отзывы наших клиентов — на Google Картах.' }
+        uk: { reviews: ['відгук', 'відгуки', 'відгуків'], more: 'Читати на Google Картах', empty: 'Відгуки наших клієнтів — на Google Картах.' },
+        ru: { reviews: ['отзыв', 'отзыва', 'отзывов'], more: 'Читать на Google Картах', empty: 'Отзывы наших клиентов — на Google Картах.' }
     }[lang];
 
     let data;
@@ -172,13 +172,21 @@ async function loadGoogleReviews() {
     setLink('[data-reviews-all]', data.reviewsUri || data.googleMapsUri);
     setLink('[data-reviews-write]', data.writeAReviewUri);
 
+    // Відмінювання: 1 відгук, 2–4 відгуки, 5+ відгуків (так само для російської)
+    const plural = (n, forms) => {
+        const n10 = n % 10, n100 = n % 100;
+        if (n10 === 1 && n100 !== 11) return forms[0];
+        if (n10 >= 2 && n10 <= 4 && (n100 < 12 || n100 > 14)) return forms[1];
+        return forms[2];
+    };
+
     const stars = (rating) => '★★★★★'.slice(0, Math.round(rating)) + '☆☆☆☆☆'.slice(0, 5 - Math.round(rating));
 
     if (data.rating) {
         const box = document.querySelector('[data-reviews-rating]');
         box.querySelector('[data-reviews-score]').textContent = data.rating.toFixed(1).replace('.', ',');
         box.querySelector('[data-reviews-stars]').textContent = stars(data.rating);
-        box.querySelector('[data-reviews-count]').textContent = data.userRatingCount ? `${data.userRatingCount} ${t.reviews}` : '';
+        box.querySelector('[data-reviews-count]').textContent = data.userRatingCount ? `${data.userRatingCount} ${plural(data.userRatingCount, t.reviews)}` : '';
         box.hidden = false;
     }
 
